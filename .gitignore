@@ -1,0 +1,3 @@
+# State files (runtime only)
+state/claude_*.json
+state/.layout_hash
